@@ -1,4 +1,5 @@
-**1.Koje su aktivnosti vase kompanije, kakve podatke zelite obradjivati? **\
+
+**1.Koje su aktivnosti vase kompanije, kakve podatke zelite obradjivati?**\
   _Kompanija je očigledna zadužena za tehnički pregled vozila. S tim na umu potrebna nam je aplikacija za evidentiranje obavljenih tehničkih pregleda. Na taj način možemo korisnicima da izdamo detaljan izvještaj o tome šta je urađeno na njihovom vozilu, dodatni komentari koje naši radnici dodaju (na primjer nešto što su uočili na vozilu i slično), cijena itd. Također potrebno nam je da vodimo evidenciju o terminima zakazanih tehničkih pregleda i historiju obavljenjih pregleda sa njihovim odgovarajućim izvještajima._
 
 **2.Kako se podaci unose i prikupljaju?**\
@@ -23,7 +24,7 @@
   _Zahtijeva prethodno dogovoren termin sa klijentom koji se treba unijeti u aplikaciju. To podrazumijeva, prije svega, ime, prezime, mjesto prebivališta i broj telefona klijenta, model automobila nad kojim se vrši pregled, datum izvođenja pregleda te inicijalni razlog dostavljanja automobila na pregled._
 
 **9.Da li postoje vrste tehnickih pregleda?**\
-  _Postoje tri vrste tehničkog pregleda: Redovni tehnički pregled, Preventivni tehnički pregled i Vanredni tehnički pregled. Više informacija o njima možete naći na [ovom linku](https://www.cvh.hr/tehnicki-pregled/vrste-tehnickog-pregleda/).
+  _Postoje tri vrste tehničkog pregleda: Redovni tehnički pregled, Preventivni tehnički pregled i Vanredni tehnički pregled. Više informacija o njima možete naći na [ovom linku](https://www.cvh.hr/tehnicki-pregled/vrste-tehnickog-pregleda/)._
 
 **10.Šta sve podrazumijeva tehnicki pregled vozila?**\
   _Ovo ovisi o kojoj vrsti tehničkog pregleda je riječ. Pogledajte link iz prethodnog odgovora_
