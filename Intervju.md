@@ -1,6 +1,6 @@
 
 **1.Koje su aktivnosti vase kompanije, kakve podatke zelite obradjivati?**\
-  _Kompanija je očigledna zadužena za tehnički pregled vozila. S tim na umu potrebna nam je aplikacija za evidentiranje obavljenih tehničkih pregleda. Na taj način možemo korisnicima da izdamo detaljan izvještaj o tome šta je urađeno na njihovom vozilu, dodatni komentari koje naši radnici dodaju (na primjer nešto što su uočili na vozilu i slično), cijena itd. Također potrebno nam je da vodimo evidenciju o terminima zakazanih tehničkih pregleda i historiju obavljenjih pregleda sa njihovim odgovarajućim izvještajima._
+  _Kompanija je očigledno zadužena za tehnički pregled vozila. S tim na umu potrebna nam je aplikacija za evidentiranje obavljenih tehničkih pregleda. Na taj način možemo korisnicima da izdamo detaljan izvještaj o tome šta je urađeno na njihovom vozilu, dodatni komentari koje naši radnici dodaju (na primjer nešto što su uočili na vozilu i slično), cijena itd. Također potrebno nam je da vodimo evidenciju o terminima zakazanih tehničkih pregleda i historiju obavljenjih pregleda sa njihovim odgovarajućim izvještajima._
 
 **2.Kako se podaci unose i prikupljaju?**\
   _Sve neophodne podatke unose uposlenici firme a isti se prikupljaju putem razgovora sa klijentima usluge._
